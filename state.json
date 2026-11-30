@@ -1,12 +1,12 @@
 {
-  "last_checked_utc": "2026-11-30T07:51:46+00:00",
+  "last_checked_utc": "2026-11-30T12:20:06+00:00",
   "last_success": {
-    "https://caifirenze.it/corsi": "2026-11-30T07:51:46+00:00",
-    "https://cailaquila.it/scuole-cai-laquila/scuola-di-alpinismo-scialpinismo-e-arrampicata-libera-nestore-nanni/": "2026-11-29T17:56:59+00:00",
-    "https://www.cairoma.it/?page_id=9946": "2026-11-30T07:51:46+00:00",
-    "https://www.scuolafrancoalletto.org/": "2026-11-30T07:51:46+00:00",
-    "https://www.scuolagransasso.org/": "2026-11-30T07:51:46+00:00",
-    "https://www.scuolapaoloconsiglio.it/home/": "2026-11-30T07:51:46+00:00"
+    "https://caifirenze.it/corsi": "2026-11-30T12:20:06+00:00",
+    "https://cailaquila.it/scuole-cai-laquila/scuola-di-alpinismo-scialpinismo-e-arrampicata-libera-nestore-nanni/": "2026-11-30T12:20:06+00:00",
+    "https://www.cairoma.it/?page_id=9946": "2026-11-30T12:20:06+00:00",
+    "https://www.scuolafrancoalletto.org/": "2026-11-30T12:20:06+00:00",
+    "https://www.scuolagransasso.org/": "2026-11-30T12:20:06+00:00",
+    "https://www.scuolapaoloconsiglio.it/home/": "2026-11-30T12:20:06+00:00"
   },
   "sources": {
     "https://caifirenze.it/corsi": {
@@ -406,7 +406,7 @@
       }
     },
     "https://www.scuolafrancoalletto.org/": {
-      "https://docs.google.com/forms/d/e/1FAIpQLSfimKBn3I1rYeJ5-kJDoQ-WL5xKTrN9tfCyAVF9EOa--0btgg/viewform": {
+      "https://forms.gle/4xX1RYBotjPjpsN49": {
         "context_hash": "36001dbb6cdf6950",
         "relevant": false,
         "title": "PREISCRIZIONE ONLINE"
@@ -446,10 +446,10 @@
         "relevant": false,
         "title": "CORSI MONOTEMATICI E STAGE BREVI"
       },
-      "https://www.scuolafrancoalletto.org/images/francoalletto/PDF/Bando-Corso-AR1-2026.pdf": {
-        "context_hash": "c6146392785d185a",
+      "https://www.scuolafrancoalletto.org/images/francoalletto/PDF/2027-SA1-bando-corso.pdf": {
+        "context_hash": "5bab6bb940b2e019",
         "relevant": false,
-        "title": "INFORMAZIONI + ISCRIZIONE (.pdf)"
+        "title": "INFORMAZIONI + ISCRIZIONE (pdf)"
       }
     },
     "https://www.scuolagransasso.org/": {
