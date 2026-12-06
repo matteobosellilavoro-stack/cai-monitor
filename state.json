@@ -1,12 +1,12 @@
 {
-  "last_checked_utc": "2026-12-05T17:57:24+00:00",
+  "last_checked_utc": "2026-12-06T07:27:37+00:00",
   "last_success": {
-    "https://caifirenze.it/corsi": "2026-12-05T17:57:24+00:00",
-    "https://cailaquila.it/scuole-cai-laquila/scuola-di-alpinismo-scialpinismo-e-arrampicata-libera-nestore-nanni/": "2026-12-05T17:57:24+00:00",
-    "https://www.cairoma.it/?page_id=9946": "2026-12-05T17:57:24+00:00",
-    "https://www.scuolafrancoalletto.org/": "2026-12-05T17:57:24+00:00",
-    "https://www.scuolagransasso.org/": "2026-12-05T17:57:24+00:00",
-    "https://www.scuolapaoloconsiglio.it/home/": "2026-12-05T17:57:24+00:00"
+    "https://caifirenze.it/corsi": "2026-12-06T07:27:37+00:00",
+    "https://cailaquila.it/scuole-cai-laquila/scuola-di-alpinismo-scialpinismo-e-arrampicata-libera-nestore-nanni/": "2026-12-06T07:27:37+00:00",
+    "https://www.cairoma.it/?page_id=9946": "2026-12-06T07:27:37+00:00",
+    "https://www.scuolafrancoalletto.org/": "2026-12-06T07:27:37+00:00",
+    "https://www.scuolagransasso.org/": "2026-12-06T07:27:37+00:00",
+    "https://www.scuolapaoloconsiglio.it/home/": "2026-12-06T07:27:37+00:00"
   },
   "sources": {
     "https://caifirenze.it/corsi": {
@@ -453,9 +453,9 @@
       }
     },
     "https://www.scuolagransasso.org/": {
-      "https://www.scuolagransasso.org/corso-a1-di-alpinismo-2": {
-        "context_hash": "6a307589c65baf70",
-        "relevant": true,
+      "https://www.scuolagransasso.org/corso-acg1-2027": {
+        "context_hash": "30b3286168692b19",
+        "relevant": false,
         "title": "Continua a leggere"
       }
     },
