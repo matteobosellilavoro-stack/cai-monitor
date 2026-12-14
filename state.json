@@ -1,12 +1,12 @@
 {
-  "last_checked_utc": "2026-12-14T08:41:16+00:00",
+  "last_checked_utc": "2026-12-14T12:57:45+00:00",
   "last_success": {
-    "https://caifirenze.it/corsi": "2026-12-14T08:41:16+00:00",
-    "https://cailaquila.it/scuole-cai-laquila/scuola-di-alpinismo-scialpinismo-e-arrampicata-libera-nestore-nanni/": "2026-12-14T08:41:16+00:00",
-    "https://www.cairoma.it/?page_id=9946": "2026-12-14T08:41:16+00:00",
-    "https://www.scuolafrancoalletto.org/": "2026-12-14T08:41:16+00:00",
-    "https://www.scuolagransasso.org/": "2026-12-14T08:41:16+00:00",
-    "https://www.scuolapaoloconsiglio.it/home/": "2026-12-14T08:41:16+00:00"
+    "https://caifirenze.it/corsi": "2026-12-14T12:57:45+00:00",
+    "https://cailaquila.it/scuole-cai-laquila/scuola-di-alpinismo-scialpinismo-e-arrampicata-libera-nestore-nanni/": "2026-12-14T12:57:45+00:00",
+    "https://www.cairoma.it/?page_id=9946": "2026-12-14T12:57:45+00:00",
+    "https://www.scuolafrancoalletto.org/": "2026-12-14T12:57:45+00:00",
+    "https://www.scuolagransasso.org/": "2026-12-14T12:57:45+00:00",
+    "https://www.scuolapaoloconsiglio.it/home/": "2026-12-14T12:57:45+00:00"
   },
   "sources": {
     "https://caifirenze.it/corsi": {
@@ -411,6 +411,11 @@
         "relevant": false,
         "title": "PREISCRIZIONE ONLINE"
       },
+      "https://forms.gle/BEUWPYWUpZJVk7U78": {
+        "context_hash": "36001dbb6cdf6950",
+        "relevant": false,
+        "title": "PREISCRIZIONE ONLINE"
+      },
       "https://www.scuolafrancoalletto.org/#titolo-111f6350d93d": {
         "context_hash": "9cde2acaa0b7f0bd",
         "relevant": false,
@@ -446,6 +451,11 @@
         "relevant": false,
         "title": "CORSI MONOTEMATICI E STAGE BREVI"
       },
+      "https://www.scuolafrancoalletto.org/images/francoalletto/PDF/2027-Bando-AL1.pdf": {
+        "context_hash": "5bab6bb940b2e019",
+        "relevant": false,
+        "title": "INFORMAZIONI + ISCRIZIONE (pdf)"
+      },
       "https://www.scuolafrancoalletto.org/images/francoalletto/PDF/2027-SA1-bando-corso.pdf": {
         "context_hash": "5bab6bb940b2e019",
         "relevant": false,
@@ -466,9 +476,9 @@
         "title": "Corso di alpinismo invernale e alta montagna 2026 – livello base e avanzato"
       },
       "https://www.scuolapaoloconsiglio.it/corsi/corso-arrampicata-vietiri-2026": {
-        "context_hash": "1d6da78b4ccb485c",
+        "context_hash": "85c4275fab2f9957",
         "relevant": true,
-        "title": "Corso di arrampicata VIE+TIRI (vie a piů tiri con protezioni mobili e fisse 2026"
+        "title": "Corso di arrampicata VIE+TIRI (vie a più tiri con protezioni mobili e fisse 2026"
       },
       "https://www.scuolapaoloconsiglio.it/corsi/corso-avanzato-scialpinismo-2025": {
         "context_hash": "7dac2a287297c0eb",
@@ -485,10 +495,10 @@
         "relevant": false,
         "title": "Corso base di scialpinismo 2027"
       },
-      "https://www.scuolapaoloconsiglio.it/corsi/corso-cascate-ghiaccio-2026": {
-        "context_hash": "55cd23e91efdabb1",
+      "https://www.scuolapaoloconsiglio.it/corsi/corso-cascate-ghiaccio-2027": {
+        "context_hash": "45909648eb4f6c93",
         "relevant": true,
-        "title": "Corso su cascate di ghiaccio 2026"
+        "title": "Corso su cascate di ghiaccio 2027"
       }
     }
   }
