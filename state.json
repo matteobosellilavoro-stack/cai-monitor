@@ -1,12 +1,12 @@
 {
-  "last_checked_utc": "2026-12-15T18:33:05+00:00",
+  "last_checked_utc": "2026-12-16T07:12:43+00:00",
   "last_success": {
-    "https://caifirenze.it/corsi": "2026-12-15T18:33:05+00:00",
-    "https://cailaquila.it/scuole-cai-laquila/scuola-di-alpinismo-scialpinismo-e-arrampicata-libera-nestore-nanni/": "2026-12-15T18:33:05+00:00",
-    "https://www.cairoma.it/?page_id=9946": "2026-12-15T18:33:05+00:00",
-    "https://www.scuolafrancoalletto.org/": "2026-12-15T18:33:05+00:00",
-    "https://www.scuolagransasso.org/": "2026-12-15T18:33:05+00:00",
-    "https://www.scuolapaoloconsiglio.it/home/": "2026-12-15T18:33:05+00:00"
+    "https://caifirenze.it/corsi": "2026-12-16T07:12:43+00:00",
+    "https://cailaquila.it/scuole-cai-laquila/scuola-di-alpinismo-scialpinismo-e-arrampicata-libera-nestore-nanni/": "2026-12-16T07:12:43+00:00",
+    "https://www.cairoma.it/?page_id=9946": "2026-12-16T07:12:43+00:00",
+    "https://www.scuolafrancoalletto.org/": "2026-12-16T07:12:43+00:00",
+    "https://www.scuolagransasso.org/": "2026-12-16T07:12:43+00:00",
+    "https://www.scuolapaoloconsiglio.it/home/": "2026-12-16T07:12:43+00:00"
   },
   "sources": {
     "https://caifirenze.it/corsi": {
@@ -476,9 +476,9 @@
         "title": "Corso di alpinismo invernale e alta montagna 2026 – livello base e avanzato"
       },
       "https://www.scuolapaoloconsiglio.it/corsi/corso-arrampicata-vietiri-2026": {
-        "context_hash": "85c4275fab2f9957",
+        "context_hash": "1d6da78b4ccb485c",
         "relevant": true,
-        "title": "Corso di arrampicata VIE+TIRI (vie a più tiri con protezioni mobili e fisse 2026"
+        "title": "Corso di arrampicata VIE+TIRI (vie a piů tiri con protezioni mobili e fisse 2026"
       },
       "https://www.scuolapaoloconsiglio.it/corsi/corso-avanzato-scialpinismo-2025": {
         "context_hash": "7dac2a287297c0eb",
