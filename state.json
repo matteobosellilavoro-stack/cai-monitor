@@ -1,12 +1,12 @@
 {
-  "last_checked_utc": "2026-12-17T17:47:30+00:00",
+  "last_checked_utc": "2026-12-18T12:48:00+00:00",
   "last_success": {
-    "https://caifirenze.it/corsi": "2026-12-17T17:47:30+00:00",
-    "https://cailaquila.it/scuole-cai-laquila/scuola-di-alpinismo-scialpinismo-e-arrampicata-libera-nestore-nanni/": "2026-12-17T17:47:30+00:00",
-    "https://www.cairoma.it/?page_id=9946": "2026-12-17T17:47:30+00:00",
-    "https://www.scuolafrancoalletto.org/": "2026-12-17T17:47:30+00:00",
-    "https://www.scuolagransasso.org/": "2026-12-17T17:47:30+00:00",
-    "https://www.scuolapaoloconsiglio.it/home/": "2026-12-17T17:47:30+00:00"
+    "https://caifirenze.it/corsi": "2026-12-18T12:48:00+00:00",
+    "https://cailaquila.it/scuole-cai-laquila/scuola-di-alpinismo-scialpinismo-e-arrampicata-libera-nestore-nanni/": "2026-12-18T12:48:00+00:00",
+    "https://www.cairoma.it/?page_id=9946": "2026-12-18T12:48:00+00:00",
+    "https://www.scuolafrancoalletto.org/": "2026-12-18T12:48:00+00:00",
+    "https://www.scuolagransasso.org/": "2026-12-18T12:48:00+00:00",
+    "https://www.scuolapaoloconsiglio.it/home/": "2026-12-18T12:48:00+00:00"
   },
   "sources": {
     "https://caifirenze.it/corsi": {
@@ -50,6 +50,11 @@
         "relevant": false,
         "title": "Sci alpino"
       },
+      "https://caifirenze.it/corsi#titolo-21cebde13c49": {
+        "context_hash": "1766840f0a42687e",
+        "relevant": true,
+        "title": "Corso Base di Alpinismo (A1) 2027"
+      },
       "https://caifirenze.it/corsi#titolo-245e0997bcd3": {
         "context_hash": "fa261825107c4306",
         "relevant": false,
@@ -75,11 +80,6 @@
         "relevant": true,
         "title": "Alpinismo Giovanile: Attività AG 2027"
       },
-      "https://caifirenze.it/corsi#titolo-cd683baa5cc0": {
-        "context_hash": "4e03fd1ec86943e1",
-        "relevant": true,
-        "title": "Corsi di escursionismo avanzato e avvicinamento alle ferrate 2026"
-      },
       "https://caifirenze.it/corsi#titolo-d023f3fb2941": {
         "context_hash": "e21a9d32f25dafed",
         "relevant": true,
@@ -94,6 +94,11 @@
         "context_hash": "a776ef8ef19ae674",
         "relevant": false,
         "title": "Corso per operatore volontario di manutenzione sentieri Chianti fiorentino"
+      },
+      "https://caifirenze.it/corsi/corso-alpinismo-a1-2027": {
+        "context_hash": "18a2b25748cb3227",
+        "relevant": true,
+        "title": "Corso Base di Alpinismo (A1) 2027"
       },
       "https://caifirenze.it/corsi/corso-ar1-2026": {
         "context_hash": "8851264f2fc24d2b",
@@ -124,11 +129,6 @@
         "context_hash": "70014ca7577ceddb",
         "relevant": false,
         "title": "Carica altri"
-      },
-      "https://caifirenze.it/escursionismo/corso-avanzato-di-escursionismo-e2-2026": {
-        "context_hash": "87a10d45cf97e1d3",
-        "relevant": true,
-        "title": "Corsi di escursionismo avanzato e avvicinamento alle ferrate 2026"
       },
       "https://caifirenze.it/escursionismo/corso-introduzione-alla-montagna-innevata-novembre-dicembre-2026": {
         "context_hash": "080f0d35674f77cf",
