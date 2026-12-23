@@ -1,12 +1,12 @@
 {
-  "last_checked_utc": "2026-12-23T13:51:13+00:00",
+  "last_checked_utc": "2026-12-23T21:56:29+00:00",
   "last_success": {
-    "https://caifirenze.it/corsi": "2026-12-23T13:51:13+00:00",
-    "https://cailaquila.it/scuole-cai-laquila/scuola-di-alpinismo-scialpinismo-e-arrampicata-libera-nestore-nanni/": "2026-12-23T13:51:13+00:00",
-    "https://www.cairoma.it/?page_id=9946": "2026-12-23T13:51:13+00:00",
-    "https://www.scuolafrancoalletto.org/": "2026-12-23T13:51:13+00:00",
-    "https://www.scuolagransasso.org/": "2026-12-23T13:51:13+00:00",
-    "https://www.scuolapaoloconsiglio.it/home/": "2026-12-23T13:51:13+00:00"
+    "https://caifirenze.it/corsi": "2026-12-23T21:56:29+00:00",
+    "https://cailaquila.it/scuole-cai-laquila/scuola-di-alpinismo-scialpinismo-e-arrampicata-libera-nestore-nanni/": "2026-12-23T21:56:29+00:00",
+    "https://www.cairoma.it/?page_id=9946": "2026-12-23T21:56:29+00:00",
+    "https://www.scuolafrancoalletto.org/": "2026-12-23T21:56:29+00:00",
+    "https://www.scuolagransasso.org/": "2026-12-23T21:56:29+00:00",
+    "https://www.scuolapaoloconsiglio.it/home/": "2026-12-23T21:56:29+00:00"
   },
   "sources": {
     "https://caifirenze.it/corsi": {
@@ -480,10 +480,10 @@
         "relevant": true,
         "title": "Corso di arrampicata VIE+TIRI (vie a piů tiri con protezioni mobili e fisse 2026"
       },
-      "https://www.scuolapaoloconsiglio.it/corsi/corso-avanzato-scialpinismo-2025": {
-        "context_hash": "7dac2a287297c0eb",
+      "https://www.scuolapaoloconsiglio.it/corsi/corso-avanzato-scialpinismo-2027": {
+        "context_hash": "e783b2f5223d0e6a",
         "relevant": false,
-        "title": "Corso avanzato di scialpinismo 2025"
+        "title": "Corso avanzato di scialpinismo 2027"
       },
       "https://www.scuolapaoloconsiglio.it/corsi/corso-base-arrampicata-2026": {
         "context_hash": "d0a8ba9dce46acd2",
