@@ -1,12 +1,12 @@
 {
-  "last_checked_utc": "2026-12-24T13:55:40+00:00",
+  "last_checked_utc": "2026-12-24T21:59:30+00:00",
   "last_success": {
-    "https://caifirenze.it/corsi": "2026-12-24T13:55:40+00:00",
-    "https://cailaquila.it/scuole-cai-laquila/scuola-di-alpinismo-scialpinismo-e-arrampicata-libera-nestore-nanni/": "2026-12-24T13:55:40+00:00",
-    "https://www.cairoma.it/?page_id=9946": "2026-12-24T13:55:40+00:00",
-    "https://www.scuolafrancoalletto.org/": "2026-12-24T13:55:40+00:00",
-    "https://www.scuolagransasso.org/": "2026-12-24T13:55:40+00:00",
-    "https://www.scuolapaoloconsiglio.it/home/": "2026-12-24T13:55:40+00:00"
+    "https://caifirenze.it/corsi": "2026-12-24T21:59:30+00:00",
+    "https://cailaquila.it/scuole-cai-laquila/scuola-di-alpinismo-scialpinismo-e-arrampicata-libera-nestore-nanni/": "2026-12-24T21:59:30+00:00",
+    "https://www.cairoma.it/?page_id=9946": "2026-12-24T21:59:30+00:00",
+    "https://www.scuolafrancoalletto.org/": "2026-12-24T21:59:30+00:00",
+    "https://www.scuolagransasso.org/": "2026-12-24T21:59:30+00:00",
+    "https://www.scuolapaoloconsiglio.it/home/": "2026-12-24T21:59:30+00:00"
   },
   "sources": {
     "https://caifirenze.it/corsi": {
@@ -416,6 +416,11 @@
         "relevant": false,
         "title": "PREISCRIZIONE ONLINE"
       },
+      "https://forms.gle/ZhcumbY5emv8KEk39": {
+        "context_hash": "36001dbb6cdf6950",
+        "relevant": false,
+        "title": "PREISCRIZIONE ONLINE"
+      },
       "https://www.scuolafrancoalletto.org/#titolo-111f6350d93d": {
         "context_hash": "9cde2acaa0b7f0bd",
         "relevant": false,
@@ -452,6 +457,11 @@
         "title": "CORSI MONOTEMATICI E STAGE BREVI"
       },
       "https://www.scuolafrancoalletto.org/images/francoalletto/PDF/2027-Bando-AL1.pdf": {
+        "context_hash": "5bab6bb940b2e019",
+        "relevant": false,
+        "title": "INFORMAZIONI + ISCRIZIONE (pdf)"
+      },
+      "https://www.scuolafrancoalletto.org/images/francoalletto/PDF/2027-Bando-SA2.pdf": {
         "context_hash": "5bab6bb940b2e019",
         "relevant": false,
         "title": "INFORMAZIONI + ISCRIZIONE (pdf)"
