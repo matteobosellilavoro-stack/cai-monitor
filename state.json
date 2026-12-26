@@ -1,12 +1,12 @@
 {
-  "last_checked_utc": "2026-12-26T13:06:38+00:00",
+  "last_checked_utc": "2026-12-26T20:55:23+00:00",
   "last_success": {
-    "https://caifirenze.it/corsi": "2026-12-26T13:06:38+00:00",
-    "https://cailaquila.it/scuole-cai-laquila/scuola-di-alpinismo-scialpinismo-e-arrampicata-libera-nestore-nanni/": "2026-12-26T13:06:38+00:00",
-    "https://www.cairoma.it/?page_id=9946": "2026-12-26T13:06:38+00:00",
-    "https://www.scuolafrancoalletto.org/": "2026-12-26T13:06:38+00:00",
-    "https://www.scuolagransasso.org/": "2026-12-26T13:06:38+00:00",
-    "https://www.scuolapaoloconsiglio.it/home/": "2026-12-26T13:06:38+00:00"
+    "https://caifirenze.it/corsi": "2026-12-26T20:55:23+00:00",
+    "https://cailaquila.it/scuole-cai-laquila/scuola-di-alpinismo-scialpinismo-e-arrampicata-libera-nestore-nanni/": "2026-12-26T20:55:23+00:00",
+    "https://www.cairoma.it/?page_id=9946": "2026-12-26T20:55:23+00:00",
+    "https://www.scuolafrancoalletto.org/": "2026-12-26T20:55:23+00:00",
+    "https://www.scuolagransasso.org/": "2026-12-26T20:55:23+00:00",
+    "https://www.scuolapaoloconsiglio.it/home/": "2026-12-26T20:55:23+00:00"
   },
   "sources": {
     "https://caifirenze.it/corsi": {
@@ -51,7 +51,7 @@
         "title": "Sci alpino"
       },
       "https://caifirenze.it/corsi#titolo-21cebde13c49": {
-        "context_hash": "1766840f0a42687e",
+        "context_hash": "281257ec779eac0c",
         "relevant": true,
         "title": "Corso Base di Alpinismo (A1) 2027"
       },
